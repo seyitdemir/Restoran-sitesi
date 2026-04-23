@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DEMİR | Gastronomi</title>
+    <link href="./dist/output.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-stone-950 text-stone-200 overflow-x-hidden">
+
+    <header class="fixed w-full z-50 py-6 px-10 pt-16 flex justify-between items-center bg-linear-to-b from-black/80 to-transparent backdrop-blur-sm">
+        <div class="text-3xl font-serif font-bold tracking-tighter text-white uppercase ">DEMİR<span class="text-amber-600 italic">.</span>
+        </div>
+<!--Masaüstü için oluşturulan menu-->
+        <nav class="hidden md:block">
+
+            <ul class="flex space-x-10 text-[10px] uppercase tracking-[0.3rem] font-medium text-stone-300">
+
+                <li><a href="#home" class="hover:text-amber-500 transition">Ana Sayfa</a></li>
+
+                <li><a href="#about" class="hover:text-amber-500 transition">Hikayemiz</a></li>
+
+                <li><a href="#menu" class="hover:text-amber-500 transition">Menu</a></li>
+
+                <li><a href="#reservation" class="hover:text-amber-500 transition text-amber-600 border border-amber-500/30 px-4 py-2">Rezervasyon</a></li>
+
+            </ul>
+        </nav>
+<!--Hamburger Menu Button-->
+        <button id="menu-btn" class="md:hidden flex flex-col gap-1.5 p-2 focus:outline-none group relative z-[100px]">
+            <span class="w-8 h-0.5 bg-white transition-all"></span>
+            <span class="w-8 h-0.5 bg-white transition-all"></span>
+            <span class="w-8 h-0.5 bg-white transition-all"></span>
+
+        </button>
+    </header>
+
+<!--Hamburger menu-->
+    <div id="mobile-menu" class="fixed inset-0 bg-stone-950 z-40 transform translate-x-full transition-transform duration-300 ease-in-out md:hidden flex flex-col items-center justify-center space-y-8">
+        
+        <ul class="text-center space-y-8 text-lg uppercase tracking-[0.4rem] font-medium text-stone-300">
+            <li><a href="#home" class="mobile-link hover:text-amber-500 transition">Ana Sayfa</a></li>
+            <li><a href="#about" class="mobile-link hover:text-amber-500 transition">Hikayemiz</a></li>
+            <li><a href="#menu" class="mobile-link hover:text-amber-500 transition">Menü</a></li>
+            <li><a href="#reservation" class="mobile-link hover:text-amber-500 transition border border-amber-600 px-6 py-3">Rezervasyon</a></li>
+        </ul>
+    </div>
+    <!--Ana sayfa bölümü-->
+    <main>
+        <section id="home" class="relative h-screen flex items-center justify-center text-center">
+            <div class="absolute inset-0 bg-black/60 z-10"></div>
+            <img src="GaziantepKale.jpg" class="absolute inset-0 w-full h-full object-cover" alt="Demir Restorant">
+
+            <div class="relative z-20 px-4">
+                <span class="text-amber-500 uppercase tracking-[0.5em] text-xs mb-6 block font-semibold">Gaziantep'in Kalbinde</span>
+                
+                <h1 class="font-serif text-7xl md:text-[10rem] leading-none text-white tracking-tighter mb-8">DEMİR</h1>
+                
+                <p class="max-w-lg mx-auto text-stone-400 text-sm md:text-base font-light tracking-wide italic">
+                    "Ateşin terbiye ettiği, ustalığın mühürlendiği eşsiz lezzetler şehri GAZİANTEP."
+                </p>
+            </div>
+        </section>
+
+<!-- Hakkımızda bölümü-->
+        <section id="about" class="py-32 px-6 container mx-auto">
+            <div class="grid md:grid-cols-2 gap-20 items-center">
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?auto=format&fit=crop&w=800" class="w-full transition duration-700 shadow-2xl" alt="Mutfak">
+                    
+                    <div class="absolute bottom-10 right-10 hidden lg:block w-64 h-64 border-2 border-amber-600/20 -z-10"></div>
+                </div>
+
+                <div class="space-y-8">
+                    <h2 class="font-serif text-5xl text-white">Ham Maddeden <br><span class="italic text-amber-600">Başyapıta</span></h2>
+                    
+                    <p class="text-stone-400 leading-relaxed font-light">
+                        Demir Restorant'ta her tabak, ismimiz gibi sağlam bir temel üzerine inşa edilir. En kaliteli yerel üreticilerden aldığımız malzemeleri, modern tekniklerle ve ateşin gücüyle işliyoruz.
+                    </p>
+
+                    <div class="h-0.2 w-20 bg-amber-600"></div>
+                </div>
+            </div>
+        </section>
+
+<!-- Yemek bölümü-->
+        <section id="menu" class="py-32 bg-stone-900/30">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-20">
+                    <h2 class="font-serif text-5xl text-white italic">Seçkinlerimiz</h2>
+            
+                    <div class="w-24 bg-amber-600 mx-auto"></div>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-12">
+                    <div class="group cursor-pointer">
+                        <div class="h-85 overflow-hidden mb-6">
+                            <img src="antrikot.jpg" class="w-full h-full object-cover hover:scale-110 transition duration-500" alt="Yemek">
+                        </div>
+
+                        <div class="flex justify-between items-baseline mb-2">
+                            <h3 class="font-serif text-xl text-white group-hover:text-amber-500 transition">Antrikot</h3>
+
+                            <span class="text-amber-600 font-medium">₺940</span>
+                        </div>
+
+                        <p class="text-xs text-stone-500 tracking-wide uppercase">48 Saat Dinlendirilmiş / Meşe Odunu</p>
+                    </div>
+
+                    <div class="group cursor-pointer ">
+                        <div class="overflow-hidden h-85 mb-6">
+                            <img src="denizMahsül.jpg" class="w-full h-full object-cover hover:scale-110 transition duration-500" alt="Yemek">
+                        </div>
+
+                        <div class="flex justify-between mb-2">
+                            <h3 class="font-serif text-xl text-white group-hover:text-amber-500 transition">Deniz Mahsulleri</h3>
+
+                            <span class="text-amber-600 font-medium">₺720</span>
+                        </div>
+                        
+                        <p class="text-xs text-stone-500 tracking-wide uppercase">Taze Safranlı / Siyah Risotto</p>
+                    </div>
+
+                    <div class="group cursor-pointer">
+                        <div class="h-85 overflow-hidden mb-6">
+                            <img src="sufle.jpg" class="w-full h-full object-cover hover:scale-110 transition duration-500" alt="Tatlı">
+                        </div>
+
+                        <div class="flex justify-between items-baseline mb-2">
+                            <h3 class="font-serif text-xl text-white group-hover:text-amber-500 transition">Sufle</h3>
+                           
+                            <span class="text-amber-600 font-medium">₺310</span>
+                        </div>
+                        
+                        <p class="text-xs text-stone-500 tracking-wide uppercase">%70 Bitter / Tuzlu Karamel</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+<!-- Rezervasyon bölümü-->
+        <section id="reservation" class="py-32 px-6">
+            <div class="max-w-4xl mx-auto bg-stone-900 p-12 md:p:20 shadow-2xl border border-white/5">
+                <div class="text-center mb-12">
+                    <h2 class="font-serif text-4xl text-white mb-4">Masa Ayırtın</h2>
+                    
+                    <p class="text-stone-500 text-sm tracking-widest uppercase font-light">Deneyiminizi planlamaya başlayın</p>
+                </div>
+
+<!--Rezervasyon yapmak için oluşturulan kayıt alanı-->
+                <form id="reservation-form" class="grid md:grid-cols-2 gap-8">
+                    <input type="text" placeholder="İsim Soyisim" class="bg-transparent border-b border-stone-700 py-3 focus:border-amber-600 outline-none transition text-white">
+                    
+                    <input type="email" placeholder="E-posta" class="bg-transparent border-b border-stone-700 py-3 focus:border-amber-600 outline-none transition text-white">
+                    
+                    <input type="date" class="bg-transparent border-b 
+                    border-stone-700 focus:border-amber-600 outline-none transition text-white scheme-dark">
+
+                    <select class="bg-stone-900 border-b border-stone-700 py-3 focus:border-amber-600 outline-none transition text-white">
+                        <option>2 Kişi</option>
+                        <option>4 Kişi</option>
+                        <option>6 Kişi</option>
+                        <option>8 Kişi</option>
+                        <option>10 Kişi</option>
+                        <option>12+ Kişi</option>
+                    </select>
+
+                    <button class="ml-auto w-full md:w-72 bg-amber-700 hover:bg-amber-600 text-white uppercase tracking-[0.4em] py-5 text-xs font-bold transition duration-300">
+                        Rezervasyon Talebi Gönder
+                    </button>
+                </form>
+
+<!--Rezervasyon talebinin başarıyla alındığını gösteren mesaj-->
+                <div id="success-message" class="hidden mt-4 p-4 bg-amber-600/20 border border-amber-600 text-white text-center text-xs tracking-widest uppercase">
+                    Rezervasyon talebiniz başarıyla alındı! En kısa sürede sizinle iletişime geçeceğiz.
+                </div>
+            </div>
+        </section>
+    </main>
+
+<!-- Footer bölümü-->
+    <footer class="py-20 border-t border-white/5 text-center">
+        <div class="text-4xl font-serif font-bold tracking-tighter text-white uppercase ">DEMİR<span class="text-amber-600 italic">.</span>
+        </div>
+
+        <div class="flex justify-center space-x-10 transform -translate-x-2.5 text-[10px] tracking-widest text-amber-600 mb-10">
+
+            <span>ŞAHİNBEY, GAZİANTEP</span>
+            <span>|</span>
+            <span>+90 212 000 00 00</span>
+            <span>|</span>
+            <span>@demirrestorant</span>
+        </div>
+        <p class="text-[9px] text-amber-600 uppercase tracking-widest">&copy; 2026 Demir Restorant. Tüm Hakları Saklıdır.</p>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
